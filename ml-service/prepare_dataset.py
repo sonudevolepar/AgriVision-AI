@@ -64,6 +64,7 @@ for class_dir in sorted(SOURCE_DIR.iterdir()):
 
     train_class_dir.mkdir(parents=True, exist_ok=True)
     val_class_dir.mkdir(parents=True, exist_ok=True)
+    # frtyfyf
 
     for image in train_images:
         shutil.copy2(
