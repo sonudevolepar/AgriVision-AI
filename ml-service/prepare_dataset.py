@@ -10,7 +10,7 @@ SOURCE_DIR = (
     BASE_DIR / "dataset" / "plantvillage"
     / "Plant_leave_diseases_dataset_without_augmentation"
 )
-
+# output
 OUTPUT_DIR = BASE_DIR / "dataset" / "processed"
 
 TRAIN_DIR = OUTPUT_DIR / "train"
