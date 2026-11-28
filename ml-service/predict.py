@@ -113,7 +113,7 @@ def predict_image(image_path):
     disease_name = class_names[
         predicted_class.item()
     ]
-
+#    hjgjjjgj
     confidence_score = confidence.item() * 100
     # print system and or printing 
     print("\n========== AGRIVISION AI ==========")
