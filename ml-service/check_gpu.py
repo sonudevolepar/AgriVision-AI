@@ -16,7 +16,7 @@ if torch.cuda.is_available():
     # GPU par tensor create karna
     x = torch.rand(1000, 1000, device="cuda")
     y = torch.rand(1000, 1000, device="cuda")
-
+    #  gpu computation gauids
     # GPU computation
     result = torch.matmul(x, y)
 
