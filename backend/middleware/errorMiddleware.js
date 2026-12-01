@@ -1,0 +1,17 @@
+
+const errorMiddleware = (err, req, res, next) => {
+    console.error("Backend Error:", err.message);
+
+    let statusCode = err.status || err.statusCode || 500;
+
+    if (err instanceof require("multer").MulterError) {
+        statusCode = err.code === "LIMIT_FILE_SIZE" ? 413 : 400;
+    }
+
+    res.status(statusCode).json({
+        success: false,
+        message: err.message || "Internal Server Error"
+    });
+};
+
+module.exports = errorMiddleware;
