@@ -45,5 +45,6 @@ const predictDisease = async (req, res, next) => {
         next(error);
     }
 };
+// dfghrh
 
 module.exports = { predictDisease };
