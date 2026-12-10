@@ -1,0 +1,21 @@
+
+import Prediction from "./pages/Prediction";
+
+function App() {
+  return (
+    <div className="app">
+      <header className="navbar">
+        <h2>🌱 AgriVision AI</h2>
+        <span>Smart Plant Disease Detection</span>
+      </header>
+
+      <Prediction />
+
+      <footer>
+        © 2026 AgriVision AI | Smart Farming, Healthy Crops
+      </footer>
+    </div>
+  );
+}
+
+export default App;
