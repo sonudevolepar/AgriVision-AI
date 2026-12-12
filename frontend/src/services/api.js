@@ -33,7 +33,7 @@ export const predictPlantDisease = async (imageFile) => {
         "Backend connection failed. Please check whether backend and ML service are running."
       );
     }
-
+// jyfyufuy
     throw error;
   }
 };
