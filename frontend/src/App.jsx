@@ -10,7 +10,7 @@ function App() {
       </header>
 
       <Prediction />
-
+{/* bjkgjkgkguitgiutiutgjtyu */}
       <footer>
         © 2026 AgriVision AI | Smart Farming, Healthy Crops
       </footer>
