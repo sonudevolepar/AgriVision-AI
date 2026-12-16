@@ -1,6 +1,6 @@
 
 import Prediction from "./pages/Prediction";
-
+// gjggku
 function App() {
   return (
     <div className="app">
