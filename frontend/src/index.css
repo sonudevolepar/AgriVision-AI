@@ -14,7 +14,7 @@
   font-size: clamp(30px, 5vw, 42px);
   margin-bottom: 15px;
 }
-
+/* heading */
 .prediction-heading p:last-child {
   color: #64748b;
   line-height: 1.7;
