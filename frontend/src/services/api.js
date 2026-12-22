@@ -4,7 +4,7 @@ export const predictPlantDisease = async (imageFile) => {
   if (!imageFile) {
     throw new Error("Please select a plant leaf image.");
   }
-
+// ffujguggj
   const formData = new FormData();
   formData.append("image", imageFile);
 
