@@ -54,7 +54,7 @@ function ImageUpload({ onPredict, loading }) {
           />
         ) : (
           <div className="upload-placeholder">
-            <span className="upload-icon">??</span>
+           <span className="upload-icon">🌿</span>
             <h3>Choose a Leaf Image</h3>
             <p>Click here to browse your device</p>
             <small>JPG, PNG or WEBP (Maximum 10 MB)</small>
