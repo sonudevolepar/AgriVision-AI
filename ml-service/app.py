@@ -12,7 +12,7 @@ from predict import load_model, transform
 
 
 # =====================================
-# 1. FASTAPI APPLICATION
+# 1. FASTAPI APPLICATION 
 # =====================================
 
 app = FastAPI(
