@@ -1,0 +1,260 @@
+﻿.agri-prediction {
+  --agri-bg: #123e2b;
+  --agri-card: #1b4a35;
+  --agri-deep: #102f23;
+  --agri-gold: #f5c65b;
+  --agri-text: #f5f7f1;
+  --agri-muted: #c0d0c4;
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 100vh;
+  padding: 55px 5% 35px;
+  background:
+    radial-gradient(circle at 10% 10%, #286044 0, transparent 32%),
+    linear-gradient(135deg, #102f23, #174b33 55%, #103c2b);
+  color: var(--agri-text);
+  font-family: Arial, sans-serif;
+}
+
+.prediction-bg-glow {
+  position: absolute;
+  z-index: -1;
+  top: 100px;
+  right: -100px;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: #e4b94c;
+  opacity: 0.06;
+  filter: blur(80px);
+}
+
+.prediction-heading {
+  max-width: 900px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.prediction-eyebrow {
+  color: var(--agri-gold);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.prediction-heading h1 {
+  margin: 15px 0;
+  color: white;
+  font-size: clamp(32px, 5vw, 54px);
+  font-weight: 800;
+}
+
+.prediction-heading h1 span {
+  color: var(--agri-gold);
+}
+
+.prediction-heading > p {
+  max-width: 680px;
+  margin: auto;
+  color: var(--agri-muted);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.prediction-dashboard {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 30px;
+  max-width: 1350px;
+  margin: auto;
+  align-items: stretch;
+}
+
+.prediction-left,
+.prediction-right {
+  min-width: 0;
+}
+
+.prediction-right {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.info-panel {
+  padding: 28px;
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 16px;
+  background: rgba(24, 57, 42, 0.92);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.16);
+}
+
+.info-panel h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 22px;
+  font-size: 22px;
+  color: white;
+}
+
+.panel-icon {
+  color: var(--agri-gold);
+  font-size: 25px;
+}
+
+.info-panel > p {
+  color: var(--agri-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.steps-box {
+  margin: 22px 0;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(8, 35, 24, 0.65);
+}
+
+.steps-box h3 {
+  margin: 0 0 15px;
+  color: white;
+  font-size: 15px;
+}
+
+.steps-box ol {
+  padding-left: 22px;
+  margin: 0;
+  color: #e2e9e3;
+}
+
+.steps-box li {
+  margin: 10px 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.info-panel .panel-tip {
+  margin-bottom: 0;
+}
+
+.model-stat {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 13px;
+  padding: 17px;
+  border-radius: 11px;
+  background: rgba(8, 35, 24, 0.65);
+}
+
+.model-stat > div {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.model-stat strong {
+  color: var(--agri-gold);
+  font-size: 23px;
+}
+
+.model-stat span {
+  font-size: 13px;
+  color: #e3ebe4;
+}
+
+.model-stat .stat-status {
+  color: var(--agri-muted);
+  text-align: right;
+}
+
+.prediction-error {
+  max-width: 1350px;
+  margin: 28px auto;
+  padding: 22px 25px;
+  border: 1px solid rgba(255, 120, 120, 0.35);
+  border-radius: 13px;
+  background: rgba(112, 35, 35, 0.3);
+  color: #ffe2df;
+}
+
+.prediction-error h3 {
+  margin: 0 0 10px;
+  color: #ffb1a8;
+}
+
+.prediction-error p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.prediction-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 30px auto;
+  color: var(--agri-gold);
+}
+
+.loading-spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(245,198,91,0.25);
+  border-top-color: var(--agri-gold);
+  border-radius: 50%;
+  animation: agri-spin 0.8s linear infinite;
+}
+
+@keyframes agri-spin {
+  to { transform: rotate(360deg); }
+}
+
+.prediction-footer {
+  margin-top: 55px;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255,255,255,0.12);
+  text-align: center;
+  color: var(--agri-muted);
+}
+
+.prediction-footer p {
+  color: var(--agri-gold);
+  font-weight: 700;
+}
+
+.prediction-footer small {
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .prediction-dashboard {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .agri-prediction {
+    padding: 35px 16px 25px;
+  }
+
+  .prediction-heading {
+    margin-bottom: 30px;
+  }
+
+  .info-panel {
+    padding: 21px;
+  }
+
+  .model-stat {
+    align-items: flex-start;
+  }
+
+  .model-stat > div {
+    flex-wrap: wrap;
+  }
+}
