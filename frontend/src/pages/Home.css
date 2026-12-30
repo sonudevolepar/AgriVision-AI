@@ -61,7 +61,7 @@
   cursor: pointer;
   transition: 0.3s;
 }
-
+/* yuguyv */
 .get-started-btn:hover {
   background: #15803d;
   transform: translateY(-3px);
