@@ -9,6 +9,28 @@ function PredictionResult({ result }) {
 
   const treatmentInfo = getTreatmentInfo(result.predicted_disease);
 
+  const confidence = Math.min(
+    100,
+    Math.max(0, Number(result.confidence) || 0)
+  );
+
+  let confidenceStatus = "Low Confidence";
+  let confidenceMessage =
+    "Prediction uncertain ho sakti hai. Clear leaf image upload karein aur agriculture expert se verify karein.";
+  let confidenceColor = "#dc2626";
+
+  if (confidence >= 80) {
+    confidenceStatus = "High Confidence";
+    confidenceMessage =
+      "AI ko is prediction par relatively high confidence hai. Phir bhi expert verification recommended hai.";
+    confidenceColor = "#16a34a";
+  } else if (confidence >= 60) {
+    confidenceStatus = "Moderate Confidence";
+    confidenceMessage =
+      "Prediction ko carefully verify karein. Better lighting mein leaf image dobara scan kar sakte hain.";
+    confidenceColor = "#d97706";
+  }
+
   return (
     <section className="result-card">
       <div className="result-icon">🌿</div>
@@ -21,16 +43,33 @@ function PredictionResult({ result }) {
 
       <div className="confidence-box">
         <span>Model Confidence Score</span>
-        <strong>{result.confidence}%</strong>
+        <strong>{confidence.toFixed(2)}%</strong>
       </div>
 
       <div className="confidence-track">
         <div
           className="confidence-fill"
           style={{
-            width: `${Math.min(100, Math.max(0, result.confidence))}%`
+            width: `${confidence}%`,
+            backgroundColor: confidenceColor
           }}
         />
+      </div>
+
+      <div
+        className="confidence-warning"
+        style={{
+          borderLeft: `4px solid ${confidenceColor}`,
+          padding: "14px",
+          marginTop: "15px",
+          borderRadius: "8px",
+          backgroundColor: `${confidenceColor}12`
+        }}
+      >
+        <h3 style={{ color: confidenceColor }}>
+          {confidenceStatus}
+        </h3>
+        <p>{confidenceMessage}</p>
       </div>
 
       <p className="device-info">
@@ -69,7 +108,7 @@ function PredictionResult({ result }) {
       </p>
 
       <p className="disclaimer">
-        These are general care suggestions. Confirm the disease with a
+        AI predictions are preliminary. Confirm the disease with a
         local agriculture expert before using any chemical treatment.
       </p>
     </section>
